@@ -1,0 +1,8 @@
+{
+  "appId": "io.github.jpalomino63.ajedrezcampeones",
+  "appName": "Campeones",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
